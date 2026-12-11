@@ -1,0 +1,21 @@
+# React
+frontend/node_modules/
+frontend/dist/
+
+# .NET
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# Temporary files
+*.log
+*.user
+*.suo
+
+# Secrets
+.env
+.env.*
+!.env.example

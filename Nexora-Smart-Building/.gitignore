@@ -1,0 +1,16 @@
+
+**/node_modules/
+**/bin/
+**/obj/
+**/dist/
+**/build/
+**/.vs/
+**/.idea/
+**/.vscode/
+**/publish/
+**/*.dll
+**/*.pdb
+**/*.log
+**/.env
+**/.env.*
+!**/.env.example

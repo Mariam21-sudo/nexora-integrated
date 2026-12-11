@@ -1,0 +1,6 @@
+@Smart_Building_HostAddress = http://localhost:5077
+
+GET {{Smart_Building_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
